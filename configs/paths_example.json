@@ -1,0 +1,7 @@
+{
+  "data_dir": "path/to/SHL_dataset_Tabular",
+  "output_dir": "outputs/tabpfn_outputs_combined_80_20",
+  "x_combined_train_file": "x_combined_train.npy",
+  "y_combined_train_file": "y_combined_train.npy",
+  "x_test_file": "x_test_100hz.npy"
+}
